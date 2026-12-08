@@ -21,8 +21,6 @@ I use AI-assisted development alongside independent verification, practical expe
 
 ### Public Projects
 
-### Public Projects
-
 **[Git Safety Preflight](https://github.com/mrkahraman/git-safety-preflight)**
 
 An offline, read-only Python tool for validating Git synchronization preconditions. Includes reproducible tests, an engineering case study, and documented security limitations.
