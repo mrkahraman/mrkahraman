@@ -21,8 +21,18 @@ I use AI-assisted development alongside independent verification, practical expe
 
 ### Public Projects
 
-Selected projects will be published here following security, licensing, and reproducibility reviews.
+### Public Projects
 
+**[Git Safety Preflight](https://github.com/mrkahraman/git-safety-preflight)**
+
+An offline, read-only Python tool for validating Git synchronization preconditions. Includes reproducible tests, an engineering case study, and documented security limitations.
+
+- **Stack:** Python, Git, unittest
+- **Verification:** 24 passing tests on Windows
+- **License:** MIT
+- **Origin:** Developed from real engineering challenges encountered while building local AI-assisted workflows.
+
+Additional projects will be published after security, licensing, and reproducibility reviews.
 ### Current Focus
 
 `Python` · `Git` · `Local LLMs` · `AI Agents` · `Automation` · `Software Testing`
